@@ -1,0 +1,19 @@
+{
+  "name": "@surfwei/cfpub",
+  "version": "0.4.1",
+  "description": "Publish local HTTP services on fixed hostnames with a Cloudflare Tunnel",
+  "type": "module",
+  "bin": {
+    "cfpub": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "bun ./cli.js --help"
+  }
+}
